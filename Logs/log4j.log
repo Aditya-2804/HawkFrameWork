@@ -1,0 +1,13 @@
+2024-02-13 16:19:46 INFO  Logs:11 - ......................CreatePIMEmployee is started
+2024-02-13 16:19:51 INFO  Logs:20 - Logging in Usindg Admin Credentials
+2024-02-13 16:20:14 INFO  Logs:20 - naviagating to the PIM page
+2024-02-13 16:20:19 WARN  Logs:24 - Adding Employee
+2024-02-13 16:20:31 WARN  Logs:28 - The Employee ID gettext is returming: 
+2024-02-13 16:20:32 WARN  Logs:32 - Employee id is Balnk
+2024-02-13 16:22:24 INFO  Logs:11 - ......................CreatePIMEmployee is started
+2024-02-13 16:22:29 INFO  Logs:20 - Logging in Usindg Admin Credentials
+2024-02-13 16:22:50 INFO  Logs:20 - naviagating to the PIM page
+2024-02-13 16:22:56 WARN  Logs:24 - Adding Employee
+2024-02-13 16:23:08 ERROR Logs:28 - The Employee ID gettext is returming: 
+2024-02-13 16:23:08 FATAL Logs:32 - Employee id is Balnk
+2024-02-14 18:37:04 INFO  Logs:11 - ......................VerifyLoginPageLogo is started
